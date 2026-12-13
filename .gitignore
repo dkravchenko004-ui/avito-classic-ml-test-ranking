@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+
+# Кэш признаков и полный CSV скоров собираются заново.
+# В репозиторий входит код и упакованный ответ.
+artifacts/cache/
+artifacts/submission.csv
